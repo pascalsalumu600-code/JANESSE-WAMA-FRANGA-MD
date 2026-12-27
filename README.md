@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Toxic-MD" width="320" />
+<img src="assets/logo.png" alt="janesse-MD" width="320" />
 
 # Toxic MD — WhatsApp Bot
 
